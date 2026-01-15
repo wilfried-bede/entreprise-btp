@@ -1,0 +1,561 @@
+:root {
+    --btp-blue-dark: #0B2C44;
+    --btp-blue: #1F5F8B;
+    --btp-orange: #F7941D;
+    --btp-gray: #EAEAEA;
+    --btp-white: #FFFFFF;
+}
+
+/* ========================= NAVBAR ========================= */
+.navbar-btp {
+    background-color: var(--btp-blue-dark);
+}
+
+.navbar-btp .nav-link,
+.navbar-btp .navbar-brand {
+    color: var(--btp-white) !important;
+}
+
+.navbar-btp .nav-link:hover {
+    color: var(--btp-orange) !important;
+}
+
+/* Logo rond */
+.navbar-logo {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Espace entre logo et menu */
+.navbar-nav {
+    margin-left: 50px; 
+}
+
+/* ========================= SLIDER ========================= */
+.slider-box {
+    border: none;          
+    padding: 0;            
+    background: #fff;      
+    overflow: hidden;      
+}
+
+.slider-img {
+    width: 100%;
+    height: 75vh;
+    object-fit: contain;   
+    object-position: top;  
+    background-color: #ddd;
+    display: block;
+}
+
+.carousel-caption {
+    background: rgba(11, 44, 68, 0.6);
+    padding: 30px;
+    border-radius: 5px;
+}
+
+.carousel-caption h1 {
+    color: #fff;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.carousel-caption p {
+    color: #eaeaea;
+    font-size: 10px;
+}
+
+/* ========================= CADRE DG ========================= */
+.dg-box {
+    border: 4px solid #fff;            /* cadre blanc solide */
+    padding: 20px;                     /* espace intérieur */
+    background: #ffffff;               /* fond bleu BTP pour faire ressortir le cadre blanc */
+    height: 100%;
+    text-align: center;
+    border-radius: 12px;               /* coins arrondis */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15); /* léger ombrage */
+}
+
+.dg-photo {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    /*border-radius: 50%;*/
+    /*border: 3px solid var(--btp-blue);*/
+}
+
+/* ========================= BARRE INFO ========================= */
+.info-bar {
+    width: 100%;
+    background-color: var(--btp-blue);
+    display: flex;
+    align-items: center;
+    height: 50px;
+    overflow: hidden;
+    font-weight: bold;
+    font-size: 14px;
+    position: relative;
+    padding-right: 130px;
+}
+
+.info-left {
+    padding: 0 10px;
+    flex-shrink: 0;
+    z-index: 1;
+    position: relative;
+    color: red;
+    font-weight: bold;
+    animation: blink 5s linear infinite;
+}
+
+.info-left::after {
+    content: "";
+    position: absolute;
+    top: 5px;
+    right: 0;
+    width: 1px;
+    height: 80%;
+    background-color: #fff;
+    animation: blink 5s linear infinite;
+}
+
+@keyframes blink {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0; }
+}
+
+.info-center {
+    flex: 1;
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+}
+
+.info-text {
+    white-space: nowrap;
+    display: inline-block;
+    padding-left: 100%;
+    animation: scroll-left 15s linear infinite;
+    color: #e7650e;
+}
+
+@keyframes scroll-left {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-100%); }
+}
+
+.info-box {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #e5d9d9;
+    font-weight: bold;
+    text-align: right;
+    z-index: 2;
+    font-size: 12px;
+}
+
+.info-box div {
+    line-height: 1.2;
+}
+
+/* ========================= FULL WIDTH ROW ========================= */
+.row.g-0 {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.row.g-0 > [class*="col-"] {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.container-fluid.px-0 {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+/* ========================= CADRE PDF ========================= */
+.document-box {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    width: 100%;
+}
+
+.document-img-wrapper {
+    position: relative;
+    height: 260px;
+    overflow: hidden;
+    border: 4px solid var(--btp-blue);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    width: 100%;
+    background: #fff;
+}
+
+.document-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Icône PDF */
+.pdf-icon {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: #dc3545;
+    color: #fff;
+    padding: 6px 12px;
+    font-weight: bold;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* ========================= CADRE PHOTO ========================= */
+.photo-box {
+    border: 4px solid #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    background: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Cadre photo collé à droite */
+.photo-box-right {
+    max-width: 320px;
+    width: 100%;
+    margin-left: auto;
+}
+
+/* Image à l'intérieur */
+.photo-img {
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ========================= CHANTIERS EN COURS ========================= */
+
+/* Conteneur global du chantier : photo + texte */
+.chantier-box {
+    position: relative;           /* pour positionner le texte sur la photo */
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+/* Image du chantier : photo fixe */
+.chantier-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;           /* optionnel : arrondi de la photo */
+}
+
+/* Cadre texte chantier superposé sur la photo */
+.chantier-text {
+    position: absolute;           /* superposé */
+    bottom: 15px;                 /* distance depuis le bas de la photo */
+    left: 50%;                    /* centré horizontalement */
+    transform: translateX(-50%);  /* correction pour centrage exact */
+    display: inline-block;
+    /*border: 2px solid #fff;*/
+    /*border-radius: 8px;*/
+    padding: 10px 15px;
+    background-color: rgba(248, 249, 250, 0.8); /* semi-transparent pour voir la photo derrière */
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    z-index: 2;
+}
+
+/* Lien "Plus de détails" caché par défaut */
+.plus-details {
+    display: none;
+    margin-top: 5px;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+/* Hover sur le cadre texte : le texte descend légèrement et fond devient orange */
+.chantier-text:hover {
+    transform: translate(-50%, 10px);       /* descend légèrement tout en restant centré */
+    background-color: var(--btp-orange);
+}
+
+/* Afficher le lien "Plus de détails" au hover sur le texte */
+.chantier-text:hover .plus-details {
+    display: block;
+    text-decoration: underline;
+    color: #fff;
+}
+
+/* ========================= ICÔNES RÉSEAUX ========================= */
+.social-icons a {
+    font-size: 20px;
+    color: var(--btp-gray);
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: var(--btp-orange);
+}
+
+/* ========================= STATISTIQUES ========================= */
+.stats-section {
+    background-color: #f8f9fa;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* TITRE + PETITE BANDE COLORÉE pour les diagrammes */
+.stat-title-wrapper {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.stat-title-band {
+    width: 30px;
+    height: 5px;
+    display: inline-block;
+    margin-right: 8px;
+    border-radius: 2px;
+}
+
+.stat-title {
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 0;
+    color: #212529;
+}
+
+/* SVG DIAGRAMME */
+.stat-svg {
+    width: 120px;
+    height: 120px;
+    transform: rotate(-90deg);
+}
+
+/* Arcs */
+.arc {
+    fill: none;
+    stroke-width: 18;
+    stroke-linecap: round;
+    transition: stroke-opacity 0.3s ease;
+}
+
+.arc-rest {
+    stroke: #e9ecef;
+}
+
+/* Texte au centre */
+.stat-text {
+    font-size: 1rem;
+    font-weight: bold;
+    fill: #212529;
+    text-anchor: middle;
+    dominant-baseline: middle;
+    transform-box: fill-box;
+    transform-origin: center;
+    transform: rotate(90deg);
+    opacity: 0; /* invisible par défaut */
+    pointer-events: none;
+}
+
+/* Affiche le pourcentage au survol de la partie correspondante */
+.arc-main:hover ~ .stat-main-text {
+    opacity: 1;
+}
+
+.arc-rest:hover ~ .stat-rest-text {
+    opacity: 1;
+}
+
+/* ========================= TITRE DE LA SECTION ========================= */
+.stats-section-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 40px;
+    position: relative;
+    font-size: 1.3rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #0d6efd;
+}
+
+/* Lignes avant et après le texte */
+.stats-section-title .line {
+    display: inline-block;
+    height: 4px; /* épaisseur de la bande */
+    background-color: #0d6efd;
+    border-radius: 2px;
+}
+
+/* Lignes courtes des deux côtés */
+.stats-section-title .line-left,
+.stats-section-title .line-right {
+    width: 50px; /* largeur fixe */
+    margin: 0 15px;
+}
+
+/* ========================= ANIMATIONS ========================= */
+.stats-section-title.animate-title .line-left {
+    animation: slideLeft 1s forwards;
+}
+
+.stats-section-title.animate-title .line-right {
+    animation: slideRight 1s forwards;
+}
+
+.stats-section-title.animate-title .title-background {
+    animation: fadeIn 1s 0.5s forwards; /* délai pour attendre que les lignes arrivent */
+}
+
+/* Keyframes pour ligne gauche */
+@keyframes slideLeft {
+    0% { transform: translateX(-100px); opacity: 0; }
+    100% { transform: translateX(0); opacity: 1; }
+}
+
+/* Keyframes pour ligne droite */
+@keyframes slideRight {
+    0% { transform: translateX(100px); opacity: 0; }
+    100% { transform: translateX(0); opacity: 1; }
+}
+
+/* Navbar BTP */
+.navbar-btp {
+    background-color: #0b2c44; /* bleu sombre BTP */
+}
+
+.navbar-btp .nav-link {
+    color: #fff;
+    font-weight: 500;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+.navbar-btp .nav-link:hover,
+.navbar-btp .nav-link:focus {
+    color: #f7941d; /* orange BTP */
+}
+
+.navbar-btp .dropdown-menu {
+    background-color: #0b2c44; /* fond bleu sombre */
+    border: none;
+    padding: 0.5rem 0;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.3s, transform 0.3s;
+}
+
+.navbar-btp .dropdown-menu.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.navbar-btp .dropdown-item {
+    color: #fff;
+    padding: 0.5rem 1.5rem;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar-btp .dropdown-item:hover {
+    background-color: #f7941d; /* orange BTP */
+    color: #fff;
+}
+
+/* Icones Bootstrap */
+.navbar-btp .bi {
+    vertical-align: middle;
+}
+
+/* Dropdown au survol */
+.navbar-btp .nav-item.dropdown:hover > .dropdown-menu {
+    display: block;          /* affiche le menu */
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Animation du menu */
+.navbar-btp .dropdown-menu {
+    display: block;           /* nécessaire pour l'animation */
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: none;     /* désactive interaction avant hover */
+}
+
+.navbar-btp .nav-item.dropdown:hover > .dropdown-menu {
+    pointer-events: auto;     /* active interaction au hover */
+}
+
+/*--------------------------- PAGE CONTACTS ----------------------------*/
+/* Bouton BTP */
+.btn-btp {
+    background-color: #0d6efd; /* bleu BTP */
+    color: #fff;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn-btp:hover {
+    background-color: #f7941d; /* orange BTP */
+    color: #fff;
+}
+
+/* Formulaire */
+.contact-form .form-control {
+    border-radius: 0;
+    border: 1px solid #ced4da;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form .form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13, 110, 253, 0.3);
+}
+
+/* Coordonnées */
+.contact-info h5 {
+    color: #0d6efd;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Carte responsive */
+.map-responsive {
+    overflow: hidden;
+    padding-bottom: 56.25%; /* 16:9 */
+    position: relative;
+    height: 0;
+}
+
+.map-responsive iframe {
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    border: 0;
+}
+
